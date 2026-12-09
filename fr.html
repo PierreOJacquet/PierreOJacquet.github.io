@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pierre O. Jacquet · Psychopathologie développementale évolutionniste et santé des populations</title>
+<meta name="description" content="Pierre O. Jacquet, chercheur en psychopathologie développementale évolutionniste et santé des populations. Recherches sur la façon dont l’adversité précoce façonne le développement humain, menées avec et pour la protection de l’enfance des Yvelines et le CESP (Inserm).">
+<link rel="alternate" hreflang="en" href="https://pierreojacquet.github.io/">
+<link rel="alternate" hreflang="fr" href="https://pierreojacquet.github.io/fr.html">
+<style>
+:root{
+  --paper:#F7F8F6;
+  --ink:#1C2533;
+  --muted:#5A6372;
+  --rule:#D9DDE2;
+  --accent:#5A3E9E;
+  --accent-soft:#ECE7F6;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --bold:Helvetica,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.0625rem;line-height:1.62;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem .75rem;z-index:10}
+
+.layout{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1180px;margin:0 auto}
+aside{position:sticky;top:0;height:100vh;overflow-y:auto;padding:3rem 2rem 2rem 2.5rem;border-right:1px solid var(--rule);font-family:var(--sans)}
+.portrait{width:210px;height:auto;aspect-ratio:3/4;object-fit:cover;display:block;margin-left:-14px}
+.initials{width:132px;height:132px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:none;align-items:center;justify-content:center;font-weight:600;font-size:2.2rem}
+aside h1{font-size:1.6rem;line-height:1.15;font-weight:600;margin:1.25rem 0 .4rem;letter-spacing:-.01em}
+.role{color:var(--muted);font-size:.93rem;line-height:1.45;margin:0 0 1.25rem}
+.lang{margin:-.5rem 0 1rem;font-size:.88rem}
+.lang a{color:var(--muted)}
+.lang a:hover{color:var(--accent)}
+.links{list-style:none;padding:0;margin:0 0 2rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.links a{display:inline-block;font-size:.82rem;font-weight:500;padding:.25rem .6rem;border:1px solid var(--rule);border-radius:999px;color:var(--ink);text-decoration:none;background:#fff}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+nav ol{list-style:none;padding:0;margin:0;border-left:1px solid var(--rule)}
+nav a{display:block;padding:.32rem 0 .32rem 1rem;margin-left:-1px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+nav a.on{color:var(--accent);border-left-color:var(--accent);font-weight:500}
+
+main{padding:3rem 3.5rem 6rem;min-width:0}
+.hero{max-width:44rem;margin-bottom:4.5rem}
+.hero svg{display:block;width:100%;height:auto;margin:0 0 1.75rem}
+.traj path{fill:none;stroke-width:1.6;stroke-linecap:round}
+.lede{font-family:var(--sans);font-size:clamp(1.6rem,3.1vw,2.3rem);line-height:1.18;font-weight:500;letter-spacing:-.015em;margin:0 0 1.25rem;max-width:30ch}
+.hero p.sub{color:var(--muted);margin:0;max-width:60ch}
+
+section{max-width:44rem;margin:0 0 4.5rem;padding-top:.5rem}
+h2{font-family:var(--sans);font-size:1.55rem;font-weight:600;letter-spacing:-.01em;margin:0 0 1.25rem;padding-bottom:.6rem;border-bottom:1px solid var(--ink)}
+h3{font-family:var(--sans);font-size:1.08rem;font-weight:600;margin:2.25rem 0 .9rem}
+h3 .count{font-weight:400;color:var(--muted);margin-left:.35rem}
+section > p{margin:0 0 1rem;max-width:65ch}
+
+.project{margin:2rem 0 0;padding:1.4rem 1.5rem 1.2rem;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--accent)}
+.project h3{margin:0 0 .75rem;font-size:1.15rem}
+.project dl{margin:0}
+.project dt{font-family:var(--sans);font-weight:600;font-size:.88rem;color:var(--accent);margin-top:.8rem}
+.project dd{margin:.15rem 0 0}
+.project .team{font-family:var(--sans);font-size:.88rem;color:var(--muted);margin:1rem 0 0}
+.theme{margin:1.25rem 0 0;padding:1.3rem 1.5rem 1.1rem;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--accent)}
+.theme h3{margin:0 0 .6rem;font-size:1.12rem}
+.theme p{margin:0 0 .6rem}
+.theme .team{margin:0;font-family:var(--sans);font-size:.88rem;color:var(--muted)}
+.others{margin-top:2.25rem}
+.others h3{margin-bottom:0}
+.others .team{display:block;margin-top:.7rem;font-family:var(--sans);font-size:.88rem;color:var(--muted)}
+.others p{margin:1.25rem 0 0;padding:1.3rem 1.5rem 1.2rem;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--accent)}
+.others strong{display:block;font-family:var(--sans);font-weight:600;font-size:1.12rem;margin-bottom:.6rem}
+
+ol.pubs,ul.rows{list-style:none;padding:0;margin:0}
+ol.pubs li,ul.rows li{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:1rem;padding:.7rem 0;border-top:1px solid var(--rule)}
+ol.pubs li:last-child,ul.rows li:last-child{border-bottom:1px solid var(--rule)}
+.yr,.when{font-family:var(--sans);font-size:.86rem;color:var(--muted);padding-top:.15rem;font-variant-numeric:tabular-nums}
+ol.pubs p,ul.rows p{margin:0;font-size:.98rem;line-height:1.55}
+ol.pubs strong{font-weight:600}
+a.doi{font-family:var(--sans);font-size:.8rem;font-weight:500;white-space:nowrap;margin-left:.2rem}
+.note{font-family:var(--sans);font-size:.86rem;color:var(--muted)}
+
+ul.collab{list-style:none;padding:0;margin:0;columns:2;column-gap:2rem}
+ul.collab li{break-inside:avoid;margin:0 0 1rem}
+ul.collab a,ul.collab .cname{font-family:var(--sans);font-weight:600;text-decoration:none}
+ul.collab .cname{color:var(--accent)}
+ul.collab span{display:block;font-size:.92rem;color:var(--muted);line-height:1.4}
+.plain{margin:0 0 1rem}
+footer{font-family:var(--sans);font-size:.82rem;color:var(--muted);max-width:44rem;border-top:1px solid var(--rule);padding-top:1rem}
+
+@media (max-width:900px){
+  .layout{display:block}
+  aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--rule);padding:2rem 1.25rem 0}
+  .portrait{width:150px;margin-left:-10px}.initials{width:96px;height:96px}
+  nav{position:sticky;top:0;background:var(--paper);margin:0 -1.25rem;padding:.25rem 1.25rem;border-top:1px solid var(--rule);z-index:5}
+  nav ol{display:flex;gap:1.1rem;overflow-x:auto;border-left:0;white-space:nowrap;scrollbar-width:none}
+  nav a{padding:.6rem 0;border-left:0;border-bottom:2px solid transparent;margin:0}
+  nav a.on{border-bottom-color:var(--accent)}
+  main{padding:2rem 1.25rem 4rem}
+  ul.collab{columns:1}
+  ol.pubs li,ul.rows li{grid-template-columns:1fr;gap:.1rem}
+}
+@media print{aside{position:static;height:auto}nav,.hero svg{display:none}.layout{display:block}}
+
+/* Typography: Helvetica Neue Light for regular text, Helvetica for bold */
+body,aside,nav a,.lede,.role,.links a,.note,.yr,.when,.team,.doi,footer,ul.collab span,h3 .count{font-weight:300}
+body{line-height:1.6}
+strong,b,h1,h2,h3,dt,aside h1,.project h3,.theme h3,.others strong,ul.collab a,ul.collab .cname,nav a.on,ol.pubs strong{font-family:var(--bold);font-weight:700}
+.lede{font-weight:300;letter-spacing:-.02em}
+
+h2{color:var(--accent);border-bottom-color:var(--accent)}
+section > h3,.others > h3{color:var(--ink)}
+.project h3,.theme h3,.others strong{color:var(--accent)}
+.project dt{color:var(--ink)}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Aller au contenu</a>
+<div class="layout">
+<aside>
+  <img class="portrait" src="photo.jpg" alt="Portrait de Pierre O. Jacquet" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+  <div class="initials" aria-hidden="true">PJ</div>
+  <h1>Pierre O. Jacquet</h1>
+  <p class="role">Chercheur en psychopathologie développementale évolutionniste et santé des populations, PhD, HDR<br>Département des Yvelines et CESP (Inserm)</p>
+  <p class="lang"><a href="index.html" hreflang="en" lang="en">English version</a></p>
+  <ul class="links">
+    <li><a href="mailto:pierre.ol.jacquet@gmail.com">E-mail</a></li>
+    <li><a href="https://scholar.google.com/citations?user=s-aiOTEAAAAJ">Google Scholar</a></li>
+    <li><a href="https://orcid.org/0000-0002-6495-5581">ORCID</a></li>
+    <li><a href="https://cesp.inserm.fr/en/node/7019">PsyDev, CESP</a></li>
+  </ul>
+  <nav aria-label="Rubriques">
+    <ol>
+      <li><a href="#about">Présentation</a></li>
+      <li><a href="#fundamental">Recherche fondamentale</a></li>
+      <li><a href="#applied">Recherche appliquée</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#grants">Financements</a></li>
+      <li><a href="#supervision">Encadrement</a></li>
+      <li><a href="#service">Activités éditoriales</a></li>
+      <li><a href="#collaborators">Collaborations</a></li>
+      <li><a href="#career">Parcours</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main>
+<div class="hero">
+  <svg class="traj" viewBox="0 0 640 170" role="img" aria-label="Des lignes partant d’un même point et divergeant en différentes trajectoires de développement">
+    <path d="M10 150 C 120 148, 200 120, 300 100 S 520 40, 630 20" stroke="#5A3E9E"/>
+    <path d="M10 150 C 120 149, 210 132, 310 118 S 500 92, 630 78" stroke="#5A3E9E" opacity=".75"/>
+    <path d="M10 150 C 110 150, 190 140, 280 130 C 330 124, 350 146, 400 140 C 450 134, 470 112, 520 118 C 570 124, 600 108, 630 104" stroke="#1C2533" opacity=".55"/>
+    <path d="M10 150 C 120 150, 230 146, 330 142 S 520 136, 630 132" stroke="#1C2533" opacity=".35"/>
+    <path d="M10 150 C 100 150, 170 146, 240 150 C 290 154, 300 128, 340 132 C 380 136, 390 160, 440 156 C 490 152, 500 130, 545 138 C 585 145, 605 156, 630 152" stroke="#1C2533" opacity=".25"/>
+    <circle cx="10" cy="150" r="4" fill="#1C2533"/>
+  </svg>
+  <p class="lede">Comment l’adversité précoce façonne la manière dont les enfants grandissent, apprennent et ressentent, et ce que la protection de l’enfance peut faire de ces connaissances.</p>
+  <p class="sub">Je travaille au sein des services de protection de l’enfance du département des Yvelines et avec l’équipe PsyDev du CESP (Inserm). Mon travail associe recherche fondamentale sur le développement humain et projets appliqués menés aux côtés des professionnels de la protection de l’enfance : assistantes familiales, éducateurs, infirmières puéricultrices, médecins et cadres.</p>
+</div>
+
+<section id="about">
+  <h2>Présentation</h2>
+  <p>Je suis chercheur en psychopathologie développementale évolutionniste et santé des populations, à l’interface entre recherche académique et action publique. Je travaille à la Direction Générale Adjointe des Solidarités du Conseil départemental des Yvelines, la collectivité chargée de la protection de l’enfance et de la santé, et je suis chercheur associé à l’équipe Psychiatrie du développement et trajectoires (PsyDev) du Centre de recherche en Épidémiologie et Santé des Populations (CESP, Inserm).</p>
+  <p>En 2022, plusieurs chercheurs et ingénieurs de recherche se sont réunis autour de projets communs, une collaboration que nous avons formalisée sous le nom d’ELaPS (Early-life adversity, Life-history and PSychopathology). Le groupe, que je coordonne, réunit des chercheurs, ingénieurs et étudiants du Département des Yvelines, de l’Inserm, de l’Université PSL (ENS) et de l’Université Paris-Saclay.</p>
+  <p>Mes recherches portent sur la façon dont les expériences d’adversité précoce façonnent le développement humain : croissance, santé et reproduction, mais aussi cognition, émotions et comportements. Elles s’appuient sur les sciences cognitives, les sciences évolutionnistes du comportement, la psychopathologie développementale et la santé publique, et combinent psychologie expérimentale, modélisation computationnelle, épidémiologie et recherche clinique.</p>
+  <p>Mon objectif central est la translation : faire en sorte que des connaissances scientifiques solides atteignent le terrain, et que les questions du terrain nourrissent en retour la recherche. Depuis les services de protection de l’enfance, je conçois, teste et déploie des outils qui aident les professionnels à repérer plus tôt les besoins des enfants et les décideurs à piloter les politiques publiques.</p>
+  <p>Ce travail repose sur trois engagements : produire des connaissances robustes et reproductibles sur le développement humain typique et atypique ; les partager avec les professionnels de la protection de l’enfance et du médico-social sous une forme utilisable ; et les traduire en solutions concrètes et évaluées pour améliorer l’évaluation, le repérage et la prévention des troubles de santé mentale chez les enfants et adolescents issus de milieux défavorisés.</p>
+</section>
+
+<section id="fundamental">
+  <h2>Recherche fondamentale</h2>
+  <p>Mes recherches fondamentales portent sur la manière dont les conditions de vie précoces, comme la privation, la menace et surtout leur imprévisibilité, s’inscrivent dans le développement. En m’appuyant sur des modèles évolutionnistes et écologiques, je considère que certaines émotions, cognitions et conduites souvent jugées problématiques peuvent se comprendre comme des réponses ajustées à des environnements passés, présents ou anticipés. Je mets cette idée à l’épreuve avec de grandes enquêtes en population, des cohortes longitudinales, des expériences et des modèles computationnels de l’apprentissage et de la prise de décision.</p>
+
+  <div class="theme">
+    <h3>Les différents visages de l’incertitude</h3>
+    <p>Un environnement précoce peut être imprévisible de plusieurs façons : par des variations lentes et durables des ressources (volatilité), ou par une irrégularité au jour le jour de l’alimentation, des soins ou de la sécurité (stochasticité). Ce travail vise à montrer qu’il s’agit de dimensions distinctes, aux conséquences différentes sur le développement et la santé mentale, et à fournir des outils validés pour les mesurer.</p>
+    <p class="team">Avec Bence C. Farkas et Valentin Wyart</p>
+  </div>
+
+  <div class="theme">
+    <h3>Stratégies d’histoire de vie et psychopathologie</h3>
+    <p>Certaines formes de psychopathologie, comme le trouble de la personnalité borderline, les troubles des conduites ou l’impulsivité, s’inscrivent-elles dans des stratégies de développement plus larges qui privilégient le court terme, comme une reproduction plus précoce ou une orientation vers le présent ? Nous abordons cette question avec des enquêtes nationales représentatives (NESARC) et une cohorte de naissance américaine suivie jusqu’à l’adolescence (Fragile Families and Child Wellbeing Study).</p>
+    <p class="team">Avec Axel Baptista, Héloïse Young, Bence C. Farkas et Mario Speranza</p>
+  </div>
+
+  <div class="theme">
+    <h3>Quand l’environnement de l’enfance et celui de l’âge adulte ne concordent pas</h3>
+    <p>Certaines difficultés psychologiques pourraient naître moins de l’adversité elle-même que d’un décalage entre l’environnement de l’enfance et celui de la vie adulte. Ce projet teste cette hypothèse du décalage dans une grande cohorte longitudinale suivie de la naissance à l’âge adulte (Cebu Longitudinal Health and Nutrition Survey).</p>
+    <p class="team">Avec Bence C. Farkas</p>
+  </div>
+
+  <div class="theme">
+    <h3>Apprendre et décider en contexte social</h3>
+    <p>Nous avons développé STaRT (Social Trade-offs Response Task), une expérience qui compare la manière dont on apprend et explore dans des situations sociales et non sociales offrant exactement les mêmes gains. Associée à des modèles computationnels, elle permet d’établir des phénotypes cognitifs individuels que nous mettons en lien avec l’adversité précoce et la psychopathologie, avec une extension aux adolescents présentant un trouble de la personnalité borderline.</p>
+    <p class="team">Avec Amric Trudel, Valentin Wyart et Bence C. Farkas</p>
+  </div>
+</section>
+
+<section id="applied">
+  <h2>Recherche appliquée</h2>
+  <p>Depuis mon arrivée au Conseil départemental des Yvelines, je mène des projets de recherche appliquée au sein même des services de protection de l’enfance, avec les professionnels qui en utiliseront les résultats. Chaque projet part d’un besoin concret exprimé sur le terrain, s’appuie sur des méthodes scientifiques validées et est conçu pour être déployé et évalué à l’échelle du département.</p>
+
+  <article class="project">
+    <h3>Repérer les besoins en santé mentale des enfants confiés</h3>
+    <dl>
+      <dt>Pourquoi</dt>
+      <dd>Les enfants et adolescents confiés à la protection de l’enfance sont bien plus exposés aux troubles de santé mentale que les autres : environ un sur deux présente un trouble psychiatrique (<a href="https://doi.org/10.1097/MD.0000000000002622">Bronsard et al., 2016</a>). Beaucoup de ces difficultés passent inaperçues, et les départements sont responsables des politiques de repérage et de prévention pour les enfants qu’ils accompagnent.</dd>
+      <dt>Quoi</dt>
+      <dd>Nous avons mis en place E2SM (Échelles d’Évaluation en Santé Mentale), un dispositif numérique départemental de repérage des besoins en santé mentale des enfants confiés à l’Aide sociale à l’enfance des Yvelines. Il repose sur la Pediatric Symptom Checklist, une famille de questionnaires courts et validés couvrant les nourrissons, les jeunes enfants et les enfants et adolescents de 4 à 18 ans. Comme tout outil de repérage, il ne pose pas de diagnostic : il signale rapidement les enfants qui ont besoin d’une évaluation approfondie ou de la poursuite de soins déjà engagés.</dd>
+      <dt>Objectifs</dt>
+      <dd>Repérer chaque enfant à son arrivée, repérer les enfants déjà accueillis, et renouveler le repérage chaque année pour suivre l’évolution des besoins de chacun. Chaque repérage aboutit à une préconisation claire, pour que tout enfant qui en a besoin soit orienté vers une évaluation ou la poursuite de ses soins.</dd>
+      <dt>Bénéfices attendus</dt>
+      <dd>Pour les enfants, moins de souffrance psychique invisible et une meilleure continuité des soins. Pour les professionnels, une base plus objective pour décider. Pour le département, des politiques publiques mieux informées et des inégalités de santé réduites.</dd>
+      <dt>État d’avancement</dt>
+      <dd>E2SM est utilisé en routine dans le service de placement familial du département et en cours d’extension au plus grand établissement d’accueil d’urgence, avec la formation des professionnels concernés. Les premiers repérages confirment qu’une part importante des enfants confiés présente des besoins significatifs en santé mentale, avec une prévalence située dans la fourchette basse de la méta-analyse la plus récente sur cette population (<a href="https://doi.org/10.1177/25161032231202256">Westlake et al., 2023</a>). Chaque préconisation est suivie jusqu’à la prise de rendez-vous.</dd>
+    </dl>
+    <p class="team">Avec Hugo Mell et Alexandra Gamelin</p>
+  </article>
+
+  <article class="project">
+    <h3>Mieux exploiter les déclarations d’événements indésirables graves grâce à l’IA</h3>
+    <dl>
+      <dt>Pourquoi</dt>
+      <dd>Lorsqu’un établissement de protection de l’enfance déclare un événement indésirable grave (EIG), il coche l’une des onze catégories prévues et rédige un récit des faits. Ces catégories sont ce qui est suivi à l’échelle régionale comme nationale : elles sont transmises chaque année aux instances nationales et servent de repères pour orienter les politiques publiques en matière de protection de l’enfance. Les récits, trop nombreux pour être lus un à un, restent largement inexploités, alors qu’ils contiennent des informations qui pourraient rendre ces indicateurs plus justes et plus utiles.</dd>
+      <dt>L’idée</dt>
+      <dd>Faire lire chaque récit anonymisé par un modèle sémantique d’IA, open source et installé localement pour qu’aucune donnée ne quitte les ordinateurs du département, et utiliser les réponses du modèle sémantique d’IA pour transformer des milliers de récits libres en informations utiles au pilotage de la protection de l’enfance.</dd>
+      <dt>Objectifs</dt>
+      <dd>Construire de nouveaux indicateurs de pilotage à partir des signaux faibles présents dans les récits ; évaluer la pertinence de la classification actuelle et en proposer une plus claire ; et faire émerger d’autres dimensions cachées des déclarations, en suivant leur évolution dans le temps et sur le territoire.</dd>
+      <dt>État d’avancement</dt>
+      <dd>L’ensemble des récits d’EIG déclarés depuis 2022 a été anonymisé et analysé. Lorsqu’il est sûr de lui, le modèle sémantique d’IA retrouve de façon très fiable les catégories choisies par les professionnels, ce qui conforte sa robustesse. L’analyse a fait émerger des informations que les catégories actuelles ne permettent pas de saisir, et suggère que certaines tendances apparentes des indicateurs officiels tiennent en partie à la manière dont les faits sont classés. Une classification plus simple et plus claire est en cours de test, et le travail se poursuit en 2027.</dd>
+    </dl>
+    <p class="team">Avec Valentin Wyart et Alexandra Gamelin</p>
+  </article>
+
+  <div class="others">
+    <h3>Autres projets</h3>
+    <p><strong>Évaluation du programme Villavenir</strong>Villavenir propose un accueil et un accompagnement éducatif et psychosocial aux adolescents confiés qui préparent leur sortie de la protection de l’enfance. Nous évaluons si le programme renforce leurs compétences psychosociales et leur autonomie, et si ces acquis se prolongent dans leur parcours scolaire et professionnel.<span class="team">Avec Hugo Mell et Manisha Madhukar</span></p>
+    <p><strong>Évaluation du Livret d’accompagnement</strong>Être placé est un bouleversement majeur pour un enfant, souvent vécu dans la confusion et l’inquiétude. Les services de protection de l’enfance des Yvelines ont conçu un livret remis aux enfants à leur arrivée, pour les aider à exprimer et apaiser leurs émotions, à échanger avec les adultes qui les entourent, et à comprendre pourquoi ils sont accueillis, ce qui va se passer et quels sont leurs droits. Nous évaluons cet outil par une approche mixte, qui associe des entretiens avec ses concepteurs, les directeurs d’établissement et les enfants eux-mêmes à une comparaison de son utilisation selon les établissements. L’objectif est de comprendre comment le livret fonctionne en pratique et s’il aide les enfants à trouver leurs repères dans l’accueil, afin de l’améliorer.<span class="team">Avec Alexandra Gamelin</span></p>
+    <p><strong>Sensibilisation et analyse des pratiques</strong>Depuis 2021, nous animons des ateliers de sensibilisation pour les professionnels de la protection de l’enfance et du médico-social sur les environnements de vie précoce, les processus de développement, la psychopathologie et les pratiques fondées sur les preuves. Nous conduisons aussi des séances d’analyse des pratiques, au cours desquelles les professionnels examinent des situations de leur quotidien à la lumière des connaissances scientifiques et cliniques actuelles, pour soutenir une pratique réflexive et éclairée par les preuves.<span class="team">Avec Hugo Mell</span></p>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="note">42 références, des plus récentes aux plus anciennes. * contribution égale. Liste complète sur <a href="https://scholar.google.com/citations?user=s-aiOTEAAAAJ">Google Scholar</a>.</p>
+  <h3 id="pub-submitted">Manuscrits soumis <span class="count">4</span></h3>
+<ol class="pubs">
+<li><span class="yr">2026</span><p>Young, H., Farkas, B.C., Mell, H., Gérardin, P., Speranza, M., <strong>Jacquet, P.O.</strong> (2026). Early-life adversity, psychopathology development, and motivational outcomes in adolescence: an integrative Bayesian random-intercept cross-lagged panel model. En révision, Development and Psychopathology. <a class="doi" href="https://osf.io/nck3m">OSF</a></p></li>
+<li><span class="yr">2026</span><p>Young, H., Farkas, B.C., Mell, H., Gérardin, P., Speranza, M., <strong>Jacquet, P.O.</strong> (2026). Emotion regulation links early deprivation to adult psychopathology. En cours d’évaluation, Evolution, Medicine, and Public Health.</p></li>
+<li><span class="yr">2026</span><p>Young, H., Passemard, C., Ruiz-Fernandez, J., Cohen, D., Gérardin, P., Speranza, M., <strong>Jacquet, P.O.</strong>*, Baptista, A.* (2026). Associations of borderline personality disorder and reproductive efforts: a systematic review. En cours d’évaluation, Comprehensive Psychiatry.</p></li>
+<li><span class="yr">2026</span><p>Trudel, A.*, Farkas, B.C.*, <strong>Jacquet, P.O.</strong>*, Wyart, V.* (2026). Social framing reshapes domain-general learning algorithms. En cours d’évaluation, Communications Psychology.</p></li>
+</ol>
+<h3 id="pub-inprep">Manuscrits en préparation <span class="count">1</span></h3>
+<ol class="pubs">
+<li><span class="yr"></span><p>Doobay, C., <strong>Jacquet, P.O.</strong>*, Baptista, A.* Borderline personality disorder, life history and early life adversity: a survey weighted network analysis. En préparation.</p></li>
+</ol>
+<h3 id="pub-preprints">Preprints <span class="count">3</span></h3>
+<ol class="pubs">
+<li><span class="yr">2026</span><p>Farkas, B.C., Wyart, V., <strong>Jacquet, P.O.</strong> (2026). Early life adversity is associated with mental health and life histories through short-term mindsets. bioRxiv. <a class="doi" href="https://doi.org/10.1101/2026.06.04.730040">DOI</a></p></li>
+<li><span class="yr">2025</span><p>Baptista, A.*, Farkas, B.C.*, Hoertel, N., Olfson, M., Speranza, M., <strong>Jacquet, P.O.</strong> (2025). Associations between reproduction-focused life strategy, sex and borderline personality disorder symptom expression: evidence from the NESARC national study. bioRxiv. <a class="doi" href="https://doi.org/10.1101/2025.09.19.676842">DOI</a></p></li>
+<li><span class="yr">2025</span><p>Bourdoncle, R., Chambon, V., <strong>Jacquet, P.O.</strong>, Baptista, A. (2025). Inner speech and borderline personality disorder. PsyArXiv. <a class="doi" href="https://doi.org/10.31234/osf.io/gcp9h_v1">DOI</a></p></li>
+</ol>
+<h3 id="pub-articles">Articles et revues dans des journaux à comité de lecture <span class="count">29</span></h3>
+<ol class="pubs">
+<li><span class="yr">2026</span><p>Carstensen, M.W., <strong>Jacquet, P.O.</strong>, Cohen, D., Jan, M., Speranza, M., Baptista, A., Chambon, V. (2026). Do locus of control and Big Five personality traits account for individual differences in social influence on agency judgments? Journal of Personality 94(2), 277-288. <a class="doi" href="https://doi.org/10.1111/jopy.13030">DOI</a></p></li>
+<li><span class="yr">2026</span><p>Farkas, B.C., Brezóczki, B., Vékony, T., <strong>Jacquet, P.O.</strong>, Nemeth, D. (2026). Faster adult implicit probabilistic statistical learning following childhood adversity. Royal Society Open Science 13(4), 252007. <a class="doi" href="https://doi.org/10.1098/rsos.252007">DOI</a></p></li>
+<li><span class="yr">2025</span><p>Farkas, B.C., <strong>Jacquet, P.O.</strong> (2025). Characterizing the role of unpredictability within different dimensions of early life adversity. Development and Psychopathology 37(4), 1996-2010. <a class="doi" href="https://doi.org/10.1017/S095457942400155X">DOI</a></p></li>
+<li><span class="yr">2024</span><p>Drion, A., Brown, K., <strong>Jacquet, P.O.</strong>*, Batterham, P.J.* (2024). Do perceived natural environment and eco-anxiety relate to mental health and quality of life? Findings from a representative adult sample. Wellbeing, Space and Society 7, 100220. <a class="doi" href="https://doi.org/10.1016/j.wss.2024.100220">DOI</a></p></li>
+<li><span class="yr">2024</span><p>Bouton, S., Chevallier, C., Cissé, A.H., Heude, B., <strong>Jacquet, P.O.</strong> (2024). Metabolic trade-offs in childhood: exploring the relationship between language development and body growth. Developmental Science 27(4), e13493. <a class="doi" href="https://doi.org/10.1111/desc.13493">DOI</a></p></li>
+<li><span class="yr">2024</span><p>Farkas, B.C., Baptista, A., Speranza, M., Wyart, V., <strong>Jacquet, P.O.</strong> (2024). Specifying the timescale of early life unpredictability helps explain the development of internalising and externalising behaviours. Scientific Reports 14, 3563. <a class="doi" href="https://doi.org/10.1038/s41598-024-54093-x">DOI</a></p></li>
+<li><span class="yr">2023</span><p>Farkas, B.C., <strong>Jacquet, P.O.</strong> (2023). Early life adversity jointly regulates body-mass index and working memory development. Proceedings of the Royal Society B 290, 20231945. <a class="doi" href="https://doi.org/10.1098/rspb.2023.1945">DOI</a></p></li>
+<li><span class="yr">2023</span><p>Baptista, A., Chambon, V., Hoertel, N., Olfson, M., Blanco, C., Cohen, D., <strong>Jacquet, P.O.</strong> (2023). Associations between early life adversity, reproduction-oriented life strategy, and borderline personality disorder. JAMA Psychiatry 80(6), 558-566. <a class="doi" href="https://doi.org/10.1001/jamapsychiatry.2023.0694">DOI</a></p></li>
+<li><span class="yr">2022</span><p>Safra, L., Lettinga, N., <strong>Jacquet, P.O.</strong>*, Chevallier, C.* (2022). Variability in repeated economic games: comparing trust game decisions to other social trust measures. Royal Society Open Science 9, 210213. <a class="doi" href="https://doi.org/10.1098/rsos.210213">DOI</a></p></li>
+<li><span class="yr">2022</span><p>Baptista, A., <strong>Jacquet, P.O.</strong>, Sidarus, N., Cohen, D., Chambon, V. (2022). Susceptibility of agency judgments to social influence. Cognition 226, 105173. <a class="doi" href="https://doi.org/10.1016/j.cognition.2022.105173">DOI</a></p></li>
+<li><span class="yr">2022</span><p>Farkas, B.C., Chambon, V., <strong>Jacquet, P.O.</strong> (2022). Do perceived control and time orientation mediate the effect of early life adversity on reproductive behaviour and health status? Insights from the European Value Study and the European Social Survey. Humanities and Social Sciences Communications 9, 52. <a class="doi" href="https://doi.org/10.1057/s41599-022-01066-y">DOI</a></p></li>
+<li><span class="yr">2021</span><p>Baptista, A., Cohen, D., <strong>Jacquet, P.O.</strong>*, Chambon, V.* (2021). The cognitive, ecological, and developmental origins of self-disturbance in borderline personality disorder. Frontiers in Psychiatry 12, 707091. <a class="doi" href="https://doi.org/10.3389/fpsyt.2021.707091">DOI</a></p></li>
+<li><span class="yr">2021</span><p>Morin, O., <strong>Jacquet, P.O.</strong>, Vaesen, K., Acerbi, A. (2021). Social information use and social information waste. Philosophical Transactions of the Royal Society B 376(1828), 20200052. <a class="doi" href="https://doi.org/10.1098/rstb.2020.0052">DOI</a></p></li>
+<li><span class="yr">2021</span><p><strong>Jacquet, P.O.</strong>*, Pazhoohi, F.*, Findling, C., Mell, H., Chevallier, C., Baumard, N. (2021). Predictive modelling of religiosity, prosociality and moralizing in 295,000 individuals from European and non-European populations. Humanities and Social Sciences Communications 8, 9. <a class="doi" href="https://doi.org/10.1057/s41599-020-00691-9">DOI</a></p></li>
+<li><span class="yr">2021</span><p>Lettinga, N., Mell, H., Algan, Y., <strong>Jacquet, P.O.</strong>*, Chevallier, C.* (2021). Childhood environmental adversity is not linked to lower levels of cooperative behaviour in economic games. Evolutionary Human Sciences 3, e29. <a class="doi" href="https://doi.org/10.1017/ehs.2021.21">DOI</a></p></li>
+<li><span class="yr">2020</span><p>Lettinga, N.*, <strong>Jacquet, P.O.</strong>*, André, J.B., Baumard, N., Chevallier, C. (2020). Environmental adversity is associated with lower investment in collective actions. PLoS One 15, e0236715. <a class="doi" href="https://doi.org/10.1371/journal.pone.0236715">DOI</a></p></li>
+<li><span class="yr">2019</span><p><strong>Jacquet, P.O.</strong>, Safra, L., Wyart, V., Baumard, N., Chevallier, C. (2019). The ecological roots of human susceptibility to social influence: a pre-registered study investigating the impact of early life adversity. Royal Society Open Science 6(2), 180454. <a class="doi" href="https://doi.org/10.1098/rsos.180454">DOI</a></p></li>
+<li><span class="yr">2018</span><p><strong>Jacquet, P.O.</strong>, Wyart, V., Desantis, A., Hsu, Y., Granjon, L., Sergent, C., Waszak, F. (2018). Human susceptibility to social influence and its neural correlates are related to perceived vulnerability to extrinsic morbidity risks. Scientific Reports 8, 13347. <a class="doi" href="https://doi.org/10.1038/s41598-018-31619-8">DOI</a></p></li>
+<li><span class="yr">2017</span><p>Collins, T., <strong>Jacquet, P.O.</strong> (2017). TMS over posterior parietal cortex disrupts trans-saccadic visual stability. Brain Stimulation 11, 390-399. <a class="doi" href="https://doi.org/10.1016/j.brs.2017.11.019">DOI</a></p></li>
+<li><span class="yr">2017</span><p>Chambon, V., Domenech, P., <strong>Jacquet, P.O.</strong>, Barbalat, G., Bouton, S., Pacherie, E., Koechlin, E., Farrer, C. (2017). Neural coding of prior expectations in hierarchical intention inference. Scientific Reports 7, 1278. <a class="doi" href="https://doi.org/10.1038/s41598-017-01414-y">DOI</a></p></li>
+<li><span class="yr">2017</span><p>Chambon, V., Farrer, C., Pacherie, E., <strong>Jacquet, P.O.</strong>, Leboyer, M., Zalla, T. (2017). Reduced sensitivity to social priors during action prediction with autism spectrum disorders. Cognition 160, 17-26. <a class="doi" href="https://doi.org/10.1016/j.cognition.2016.12.005">DOI</a></p></li>
+<li><span class="yr">2016</span><p><strong>Jacquet, P.O.</strong>, Roy, A.C., Chambon, V., Borghi, A.M., Salemme, R., Farnè, A. (2016). Changing ideas about others&#x27; intentions: updating prior expectations tunes activity in the human motor system. Scientific Reports 6, 26995. <a class="doi" href="https://doi.org/10.1038/srep26995">DOI</a></p></li>
+<li><span class="yr">2015</span><p><strong>Jacquet, P.O.</strong>, Avenanti, A. (2015). Perturbing the action observation network during perception and categorization of actions&#x27; goals and grips: state-dependency and virtual lesion TMS effects. Cerebral Cortex 25, 598-608. <a class="doi" href="https://doi.org/10.1093/cercor/bht242">DOI</a></p></li>
+<li><span class="yr">2012</span><p><strong>Jacquet, P.O.</strong>, Chambon, V., Borghi, A.M., Tessari, A. (2012). Object affordances tune observers&#x27; prior expectations about tool-use behaviors. PLoS One 7, e39629. <a class="doi" href="https://doi.org/10.1371/journal.pone.0039629">DOI</a></p></li>
+<li><span class="yr">2012</span><p>Acerbi, A., <strong>Jacquet, P.O.</strong>, Tennie, C. (2012). Behavioral constraints and the evolution of faithful social learning. Current Zoology 58, 307-318. <a class="doi" href="https://doi.org/10.1093/czoolo/58.2.307">DOI</a></p></li>
+<li><span class="yr">2012</span><p>Scorolli, C., <strong>Jacquet, P.O.</strong>, Binkofski, F., Nicoletti, R., Tessari, A., Borghi, A.M. (2012). Abstract and concrete phrases processing differentially modulates cortico-spinal excitability. Brain Research 1488, 60-71. <a class="doi" href="https://doi.org/10.1016/j.brainres.2012.10.004">DOI</a></p></li>
+<li><span class="yr">2012</span><p>Sablier, J., Stip, E., <strong>Jacquet, P.</strong>, Giroux, S., Pigot, H., Franck, N.; Mobus Group (2012). Ecological assessments of activities of daily living and personal experiences with Mobus, an assistive technology for cognition: a pilot study in schizophrenia. Assistive Technology 24, 67-77. <a class="doi" href="https://doi.org/10.1080/10400435.2012.659324">DOI</a></p></li>
+<li><span class="yr">2011</span><p>Chambon, V., Pacherie, E., Barbalat, G., <strong>Jacquet, P.</strong>, Franck, N., Farrer, C. (2011). Mentalizing under influence: abnormal dependence on prior expectations in patients with schizophrenia. Brain 134, 3728-3741. <a class="doi" href="https://doi.org/10.1093/brain/awr306">DOI</a></p></li>
+<li><span class="yr">2009</span><p>Demily, C., <strong>Jacquet, P.</strong>, Marie-Cardine, M. (2009). How to differentiate schizophrenia from bipolar disorder using cognitive assessment? L&#x27;Encéphale 35, 139-145. <a class="doi" href="https://doi.org/10.1016/j.encep.2008.03.011">DOI</a></p></li>
+</ol>
+<h3 id="pub-chapters">Chapitre d’ouvrage <span class="count">1</span></h3>
+<ol class="pubs">
+<li><span class="yr">2026</span><p><strong>Jacquet, P.O.</strong>, Young, H., Baptista, A. (2026). Integrating insights from sexual selection theory and life history theory into psychotherapy: evolutionary perspectives on mental health and the treatment of sex- and gender-related issues. In: M. Brüne &amp; S. Cheli (Eds.), The Evolution of Psychotherapy. Springer Nature.</p></li>
+</ol>
+<h3 id="pub-letters">Commentaires et lettres <span class="count">4</span></h3>
+<ol class="pubs">
+<li><span class="yr">2017</span><p>Mell, H., Safra, L., Baumard, N., <strong>Jacquet, P.O.</strong> (2017). Climate is not a good candidate to account for variations in aggression and violence across space and time. Behavioral and Brain Sciences 40, e91. <a class="doi" href="https://doi.org/10.1017/S0140525X16001060">DOI</a></p></li>
+<li><span class="yr">2016</span><p><strong>Jacquet, P.O.</strong>, Baumard, N., Chevallier, C. (2016). Does culture get embrained? Proceedings of the National Academy of Sciences USA 113, E2873. <a class="doi" href="https://doi.org/10.1073/pnas.1603143113">DOI</a></p></li>
+<li><span class="yr">2012</span><p><strong>Jacquet, P.O.</strong>, Tessari, A., Binkofski, F., Borghi, A.M. (2012). Can object affordances impact on human social learning of tool use? Behavioral and Brain Sciences 35, 227-228. <a class="doi" href="https://doi.org/10.1017/S0140525X11002032">DOI</a></p></li>
+<li><span class="yr">2012</span><p>Chambon, V., Domenech, P., Barbalat, G., Pacherie, E., <strong>Jacquet, P.O.</strong>, Farrer, C. (2012). Reply: The Bayesian equation and psychosis. Brain 135, e218. <a class="doi" href="https://doi.org/10.1093/brain/aws169">DOI</a></p></li>
+</ol>
+</section>
+
+<section id="grants">
+  <h2>Financements</h2>
+  <h3>En cours</h3>
+  <ul class="rows"><li><span class="when">2027–2030</span><p><strong>aSOFUNPSY</strong> : comprendre les bases algorithmiques du fonctionnement social chez les adolescents et les adultes avec et sans psychopathologie. Programme franco-allemand FRAL, ANR et DFG. Coordination de la partie française ; partie allemande coordonnée par Azzurra Ruggeri. Partenaires : Valentin Wyart, Axel Baptista. Financé par l’ANR et la DFG. 835 000 €.</p></li></ul>
+  <h3>Terminés</h3>
+  <ul class="rows"><li><span class="when">2022–2026</span><p>Mesurer les effets de l’imprévisibilité et de la volatilité de l’environnement précoce sur le développement psychologique. ANR Jeunes Chercheuses Jeunes Chercheurs (ANR-22-CE28-0012-01). Porteur du projet. 238 000 €</p></li>
+<li><span class="when">2025–2026</span><p>La valeur adaptative de la psychopathologie : l’hypothèse du décalage entre environnement précoce et environnement adulte. Graduate School de Santé publique, Université Paris-Saclay. Porteur du projet. 35 000 €</p></li></ul>
+</section>
+
+<section id="supervision">
+  <h2>Encadrement</h2>
+  <h3>En cours</h3>
+  <ul class="rows"><li><span class="when">Post-doc</span><p>Bence Csaba Farkas, PhD (depuis 2025). Bourse postdoctorale de la Fondation pour la Recherche Médicale, 2026–2028, sur un projet que j’ai conçu</p></li>
+<li><span class="when">Doctorat</span><p>Héloïse Young, pédopsychiatre (CHU de Rouen), doctorante en santé publique, Université Paris-Saclay (depuis 2023). Co-encadrant : Mario Speranza</p></li>
+<li><span class="when">Doctorat</span><p>Amric Trudel, doctorant en sciences cognitives, Université PSL (ENS) (2023–2027). Co-encadrant : Valentin Wyart</p></li>
+<li><span class="when">Ingénieur</span><p>Hugo Mell, PhD, ingénieur de recherche (depuis 2023)</p></li>
+<li><span class="when">Master 2</span><p>Adèle Julia, biostatistique, Université Paris-Saclay (2026–2027)</p></li></ul>
+  <h3>Passés</h3>
+  <ul class="rows"><li><span class="when">Doctorat</span><p>Bence Csaba Farkas, doctorat en santé publique, Université Paris-Saclay (2022–2025, soutenu en octobre 2025). Co-encadrant : Mario Speranza</p></li>
+<li><span class="when">Doctorat</span><p>Niels Lettinga, doctorat en sciences cognitives, ENS / Université Paris-Descartes (2018–2021). Co-encadrante : Coralie Chevallier</p></li>
+<li><span class="when">Post-doc</span><p>Axel Baptista, pédopsychiatre, PhD en sciences cognitives (2022–2023)</p></li>
+<li><span class="when">Post-doc</span><p>Farid Pazhoohi, chercheur postdoctoral invité (6 mois), aujourd’hui Assistant Professor of Psychology, University of Plymouth</p></li>
+<li><span class="when">Master</span><p>Flore Roy-Chatelain et Nehila Cheikh (M2 sciences sociales, ENS-PSL, 2025–2026), Chloé Doobay (M2 ingénierie computationnelle, ESPCI Paris-PSL, 2025–2026), Aglaé Drion (M2, 2022–2023), Thelma Samuel (M1, 2021–2022), Conall O’Deasmhunaigh (master de santé publique, EHESP, 2021–2022), Bence Csaba Farkas (M1 2019–2020, M2 2020–2021)</p></li>
+<li><span class="when">DU</span><p>Chloé Bourlier et Tiphaine Boutin, professionnelles de la protection de l’enfance, DU de psychotraumatologie, Université Paris-Descartes</p></li></ul>
+</section>
+
+<section id="service">
+  <h2>Activités éditoriales</h2>
+  <h3>Comités éditoriaux</h3>
+  <p class="plain">Academic editor, <em>PLOS Mental Health</em>. Auparavant, <em>Frontiers in Psychiatry</em>.</p>
+  <h3>Expertise d’articles</h3>
+  <p class="plain">Acta Psychologica, Borderline Personality Disorder and Emotion Dysregulation, Brain Disorders, Child Development, Cognitive, Affective, &amp; Behavioral Neuroscience, Epidemiology and Psychiatric Sciences, European Child and Adolescent Psychiatry, Evolutionary Human Sciences, Frontiers in Psychiatry, Frontiers in Psychology, Journal of Business Research, Journal of Clinical Psychology, Medicina, Physiology &amp; Behavior, PLOS Mental Health, PLoS One, Psychological Reports, Psychology Research and Behavior Management, Review of General Psychology.</p>
+</section>
+
+<section id="collaborators">
+  <h2>Collaborations</h2>
+  <ul class="collab"><li><a href="https://www.linkedin.com/in/axel-baptista-0a23878/">Axel Baptista</a><span>Pédopsychiatrie, CH de Versailles ; UVSQ</span></li>
+<li><a href="https://www.udg.edu/ca/directori/pagina-personal?ID=186544">Thomas Castelain</a><span>Groupe Comparative Minds, Universitat de Girona</span></li>
+<li><a href="https://sites.google.com/site/chambonvalerian/">Valérian Chambon</a><span>Institut Jean Nicod, CNRS, ENS-PSL, Paris</span></li>
+<li><strong class="cname">Alexandra Gamelin</strong><span>Directrice de l’Observatoire Départemental de la Protection de l’Enfance, Conseil départemental des Yvelines</span></li>
+<li><a href="https://cesp.inserm.fr/en/node/13757">Priscille Gérardin</a><span>Pédopsychiatrie, CHU de Rouen ; équipe PsyDev, CESP, Inserm</span></li>
+<li><a href="https://www.udg.edu/ca/directori/pagina-personal?ID=2002778">Miquel Llorente</a><span>Groupe Comparative Minds, Universitat de Girona</span></li>
+<li><a href="https://cesp.inserm.fr/en/node/7019">Mario Speranza</a><span>Pédopsychiatrie, CH de Versailles ; équipe PsyDev, CESP, Inserm</span></li>
+<li><a href="https://sites.google.com/site/valentinwyart/">Valentin Wyart</a><span>LNC2, Inserm, ENS-PSL, Paris</span></li></ul>
+</section>
+
+<section id="career">
+  <h2>Parcours</h2>
+  <h3>Affiliations actuelles</h3>
+  <p class="plain">Chercheur senior, Direction Générale Adjointe des Solidarités, Conseil départemental des Yvelines, Versailles. Coordinateur du groupe de recherche ELaPS.</p>
+  <p class="plain">Chercheur associé, équipe Psychiatrie du développement et trajectoires (PsyDev), Centre de recherche en Épidémiologie et Santé des Populations (CESP), Inserm U1018, Université Paris-Saclay, Villejuif.</p>
+  <h3>Postes</h3>
+  <ul class="rows"><li><span class="when">2021–auj.</span><p>Chercheur senior, Département des Yvelines (Direction Générale Adjointe des Solidarités, anciennement Enfance Famille Santé) et Institut du Psychotraumatisme de l’Enfant et de l’Adolescent (IPEA), CH de Versailles</p></li>
+<li><span class="when">2019–2021</span><p>Chercheur postdoctoral, Laboratoire de Neurosciences Cognitives et Computationnelles (LNC2), Inserm U960, ENS-PSL. Avec Valentin Wyart et Valérian Chambon</p></li>
+<li><span class="when">2017–2019</span><p>Chercheur postdoctoral, Institut Jean Nicod, CNRS UMR8129, ENS-PSL. Avec Nicolas Baumard</p></li>
+<li><span class="when">2015–2017</span><p>Chercheur postdoctoral, LNC2, Inserm U960, ENS-PSL. Avec Coralie Chevallier</p></li>
+<li><span class="when">2013–2015</span><p>Chercheur postdoctoral, Laboratoire Psychologie de la Perception, CNRS UMR8242, Université Paris-Descartes. Avec Florian Waszak et Thérèse Collins</p></li></ul>
+  <h3>Formation</h3>
+  <ul class="rows"><li><span class="when">2024</span><p>Habilitation à Diriger des Recherches (HDR), Études cognitives, Université PSL (ENS)</p></li>
+<li><span class="when">2009–2012</span><p>Doctorat en neurosciences cognitives, programme doctoral international, Université de Bologne. Directrice : Anna Borghi</p></li>
+<li><span class="when">2006–2007</span><p>Master professionnel en neuropsychologie clinique et cognitive, Université Strasbourg 1</p></li>
+<li><span class="when">2004–2007</span><p>Master en sciences cognitives, spécialité recherche en neuropsychologie cognitive, Université Lyon 2</p></li></ul>
+</section>
+
+<footer>Dernière mise à jour : décembre 2026.</footer>
+</main>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav a'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){a.classList.remove('on');a.removeAttribute('aria-current')});
+        var a=map[e.target.id];
+        if(a){a.classList.add('on');a.setAttribute('aria-current','true');
+          if(window.innerWidth<=900&&a.scrollIntoView){a.scrollIntoView({block:'nearest',inline:'center'})}}
+      }
+    });
+  },{rootMargin:'-20% 0px -70% 0px'});
+  document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)});
+})();
+</script>
+</body>
+</html>
